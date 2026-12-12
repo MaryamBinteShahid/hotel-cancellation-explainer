@@ -1,0 +1,6 @@
+kernel_width,mean LIME R²,mean |surrogate − model|,mean top-3 agreement (info only)
+default (3.82),0.375,0.179,0.156
+2.0,0.377,0.165,0.156
+1.0,0.367,0.079,0.467
+0.75,0.372,0.053,0.667
+0.5,0.021,0.002,0.4

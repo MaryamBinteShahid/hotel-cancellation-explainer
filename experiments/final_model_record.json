@@ -1,0 +1,164 @@
+{
+  "final_model": "XGBoost",
+  "best_params": {
+    "clf__colsample_bytree": 0.5070399113575422,
+    "clf__learning_rate": 0.031613486864962057,
+    "clf__max_depth": 10,
+    "clf__min_child_weight": 3,
+    "clf__n_estimators": 618,
+    "clf__reg_lambda": 3.487712624545931,
+    "clf__scale_pos_weight": 1,
+    "clf__subsample": 0.9705203514053395
+  },
+  "f1_optimal_thresholds_from_validation": {
+    "XGBoost": 0.35227277874946594,
+    "LogisticRegression": 0.5291131622143923
+  },
+  "selection_rule": "highest mean 3-fold CV ROC-AUC on train among black-box models; validation used as a check",
+  "cv_summary": [
+    {
+      "model": "LogisticRegression",
+      "n_trials": 8,
+      "cv_auc_mean": 0.8313,
+      "cv_auc_std": 0.0022,
+      "train_auc_mean": 0.8332,
+      "search_minutes": 0.2
+    },
+    {
+      "model": "RandomForest",
+      "n_trials": 8,
+      "cv_auc_mean": 0.8886,
+      "cv_auc_std": 0.001,
+      "train_auc_mean": 0.9954,
+      "search_minutes": 2.4
+    },
+    {
+      "model": "XGBoost",
+      "n_trials": 15,
+      "cv_auc_mean": 0.894,
+      "cv_auc_std": 0.0015,
+      "train_auc_mean": 0.9603,
+      "search_minutes": 2.2
+    },
+    {
+      "model": "LightGBM",
+      "n_trials": 15,
+      "cv_auc_mean": 0.8923,
+      "cv_auc_std": 0.0014,
+      "train_auc_mean": 0.9547,
+      "search_minutes": 2.1
+    }
+  ],
+  "validation_scores": [
+    {
+      "model": "LogisticRegression",
+      "ROC-AUC": 0.8322,
+      "PR-AUC": 0.6535,
+      "Accuracy": 0.7442,
+      "Precision": 0.5238,
+      "Recall": 0.7773,
+      "F1": 0.6258,
+      "LogLoss": 0.5076,
+      "Brier": 0.1704
+    },
+    {
+      "model": "RandomForest",
+      "ROC-AUC": 0.8925,
+      "PR-AUC": 0.7624,
+      "Accuracy": 0.8344,
+      "Precision": 0.7113,
+      "Recall": 0.6704,
+      "F1": 0.6902,
+      "LogLoss": 0.3708,
+      "Brier": 0.1172
+    },
+    {
+      "model": "XGBoost",
+      "ROC-AUC": 0.8977,
+      "PR-AUC": 0.7777,
+      "Accuracy": 0.836,
+      "Precision": 0.7457,
+      "Recall": 0.6132,
+      "F1": 0.673,
+      "LogLoss": 0.3497,
+      "Brier": 0.113
+    },
+    {
+      "model": "LightGBM",
+      "ROC-AUC": 0.8974,
+      "PR-AUC": 0.7765,
+      "Accuracy": 0.8376,
+      "Precision": 0.7505,
+      "Recall": 0.614,
+      "F1": 0.6754,
+      "LogLoss": 0.3501,
+      "Brier": 0.1133
+    }
+  ],
+  "test_scores": [
+    {
+      "model": "XGBoost",
+      "ROC-AUC": 0.902,
+      "PR-AUC": 0.7855,
+      "Accuracy": 0.8374,
+      "Precision": 0.7452,
+      "Recall": 0.622,
+      "F1": 0.6781,
+      "LogLoss": 0.3423,
+      "Brier": 0.1111
+    },
+    {
+      "model": "LogisticRegression",
+      "ROC-AUC": 0.8366,
+      "PR-AUC": 0.6685,
+      "Accuracy": 0.7435,
+      "Precision": 0.523,
+      "Recall": 0.7742,
+      "F1": 0.6243,
+      "LogLoss": 0.4967,
+      "Brier": 0.1679
+    }
+  ],
+  "validation_auc_without_country": 0.8555435861885061,
+  "decision_threshold": 0.5,
+  "trained_on": "train + validation",
+  "n_train_rows": 74139,
+  "n_test_rows": 13084,
+  "features": [
+    "lead_time",
+    "arrival_date_day_of_month",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "booking_changes",
+    "days_in_waiting_list",
+    "adr",
+    "required_car_parking_spaces",
+    "total_of_special_requests",
+    "is_repeated_guest",
+    "has_agent",
+    "has_company",
+    "hotel",
+    "arrival_date_month",
+    "meal",
+    "country",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type"
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}
