@@ -3,7 +3,7 @@
 Predicts whether a hotel booking will be cancelled (XGBoost) and explains each prediction with SHAP and LIME.
 Dataset: Hotel Booking Demand (Antonio, Almeida and Nunes, 2019), Kaggle upload by jessemostipak.
 
-**Live app:** <paste Streamlit link here>
+**Live app:** https://hotel-cancellation-explainer-g3uegz4hnmjh5s7mwna2af.streamlit.app/
 
 ## Run the app locally
 ```bash
